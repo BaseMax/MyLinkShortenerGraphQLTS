@@ -20,8 +20,8 @@
     "test:e2e": "jest --config ./test/jest-e2e.json"
   },
   "dependencies": {
-    "@apollo/server": "^5.5.0",
-    "@nestjs/apollo": "^13.4.5",
+    "@apollo/server": "^5.5.4",
+    "@nestjs/apollo": "^14.2.2",
     "@nestjs/common": "^11.1.17",
     "@nestjs/core": "^11.1.18",
     "@nestjs/graphql": "^14.1.0",
